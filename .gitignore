@@ -1,0 +1,10 @@
+node_modules/
+test-results/
+html-report/
+allure-results/
+allure-report/
+playwright-report/
+.env
+*.png
+*.webm
+*.zip
